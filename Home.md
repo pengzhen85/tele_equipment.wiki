@@ -15,7 +15,11 @@ id sem consectetuer libero luctus adipiscing.
 > 
 > 1.   这是第一行列表项。
 > 2.   这是第二行列表项。
-> 
+> | Tables        | Are           | Cool  |
+> | ------------- |:-------------:| -----:|
+> | col 3 is      | right-aligned | $1600 |
+> | col 2 is      | centered      |   $12 |
+> | zebra stripes | are neat      |    $1 |
 > 给出一些例子代码：
 > 
 >     return shell_exec("echo $input | $markdown_script");
@@ -36,11 +40,7 @@ Suspendisse id sem consectetuer libero luctus adipiscing.
 
 *****
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+
 
 This is [an example](http://example.com/ "Title") inline link.
 
